@@ -6,7 +6,10 @@ A GitHub Actions + Python project that periodically collects the publicly availa
 
 The workflow runs every 15 minutes from 11:00 through 15:45 Nepal Standard Time (Asia/Kathmandu), Monday through Friday. You can also start a run manually from the Actions tab.
 
-GitHub scheduled workflows are not guaranteed to start at the exact minute. The collection timestamp in each row records when this bot actually fetched the data.
+GitHub scheduled workflows are not guaranteed to start at the exact minute. The collection timestamp in each row records when this bot actually fetched the data. (was supposed to run every15 minutes but i thought an hour of interval would be better)
+
+
+
 
 ## Important data-source limitation
 
