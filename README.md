@@ -30,17 +30,6 @@ This is an independent community project, not an official NEPSE service. Check t
 - `.github/workflows/collect.yml` — GitHub Actions schedule.
 - `requirements.txt` — Python dependencies.
 
-## Create the repository
-
-1. Sign in to GitHub and choose **New repository**.
-2. Name it `nepse-automated-tracker`.
-3. Choose **Public** or **Private**. Private is fine.
-4. Create the repository.
-5. Upload the project files and folders, keeping their paths exactly as shown.
-6. In **Settings → Actions → General → Workflow permissions**, ensure workflows can have read and write permissions. The workflow also declares `contents: write`.
-7. Open **Actions**, select **NEPSE Stock Price Collector**, and choose **Run workflow** to test it.
-8. Open the latest run and inspect its logs.
-9. After a successful run, open the `data` folder. Both database files should appear after the workflow commits them.
 
 ## Downloading the data
 
